@@ -1,0 +1,18 @@
+Besoin a  rajouter dans l'application, / page web
+
+
+En fonction de l'heure, je veux qu'une image soit visible sur la page selon les regles suivantes: 
+
+
+entre : 9h et 11h30 : afficher une image qui représente le matin 
+Entre 11h30 et 12h15 :  afficher un visuel représentant de la nourriture en cours de cuisson
+entre 12h15  et 13h30 ; afficher un visuel représentant un repas 
+entre 13h30 et 16h afficher une image qui représente l'après midi
+entre 16h et 16h30 : afficher une image qui représente un café
+entre 16h30 et 18h : afficher l'image qui représente l'après midi
+
+Règles supplémentaires : 
+entre 18h et 9h : afficher un visuel de nuit
+le visuel peut être une image ou un  gif  animé 
+Attention aux bornes des plages horaires
+Ajoute la météo

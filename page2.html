@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connexion — Mon Compte</title>
+  <link rel="stylesheet" href="https://assets.bouyguestelecom.fr/TRILOGY/trilogy-styles@4.10.0/default/trilogy.css">
+  <style>
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    .login-page {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 20px;
+    }
+
+    .login-card {
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+
+    .title {
+      text-align: center;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    @media screen and (max-width: 480px) {
+      .button-group {
+        flex-direction: column;
+      }
+    }
+
+    #loadingOverlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(255, 255, 255, 0.9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #3273dc;
+      z-index: 9999;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="columns is-multiline">
+    <div class="column is-12">
+      <p class="title is-level-1">Selecthor</p>
+    </div>
+  </div>
+
+  <div class="login-page">
+    <div class="card login-card">
+      <div class="card-content">
+        <p class="title is-level-3">Créeation de compte AWS</p>
+
+        <div class="field">
+          <label class="label">Nom de compte</label>
+          <div class="control">
+            <input class="input" type="text" placeholder="Entrez votre nom de compte" id="username">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label">Adresse mail</label>
+          <div class="control">
+            <input class="input" type="email" placeholder="Entrez votre Adresse mail" id="password">
+          </div>
+        </div>
+
+    
+
+        <div class="field mt-4">
+          <div class="control button-group">
+            <button class="button is-conversion is-fullwidth" onclick="handleLogin()">Création de compte AWS</button>
+            <button class="button is-light is-fullwidth" onclick="handleCancel()">Annuler</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="loadingOverlay">Connexion en cours…</div>
+
+  <script>
+    function handleLogin() {
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const message = document.getElementById("loginMessage");
+
+      if (username === "tux" && password === "doudou") {
+        message.style.display = "none";
+        document.getElementById("loadingOverlay").style.display = "flex";
+
+        setTimeout(() => {
+          window.location.href = "file:///C:/Users/doudou120/Desktop/stage/page1.html";
+        }, 2000); // délai de 2 secondes
+      } else {
+        message.style.display = "block";
+      }
+    }
+
+    function handleCancel() {
+      document.getElementById("username").value = "";
+      document.getElementById("password").value = "";
+      document.getElementById("loginMessage").style.display = "none";
+    }
+  </script>
+</body>
+
+</html>
